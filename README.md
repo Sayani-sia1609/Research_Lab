@@ -97,7 +97,7 @@ The project demonstrates practical applications of:
 
 Computer Science Engineering | AI & ML
 
-[GitHub](https://github.com/Sayani-sia1609) · \
+[GitHub](https://github.com/Sayani-sia1609) · 
 
 ---
 
